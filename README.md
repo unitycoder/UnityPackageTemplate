@@ -1,2 +1,1 @@
-# UnityPackageTemplate
-template for unity package manager asset (install from git)
+Use this file to describe your package's features.
